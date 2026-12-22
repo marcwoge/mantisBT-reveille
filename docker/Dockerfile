@@ -1,13 +1,13 @@
 # Reveille – local MantisBT test image.
-# Builds a known-good MantisBT 2.x on a supported, patched PHP (8.4.27; PHP 8.2
+# Builds a known-good MantisBT 2.x on a supported, patched PHP (8.4.29; PHP 8.2
 # reaches security EOL on 2026-12-31). Syntax of the plugin on other PHP
 # versions is covered by the lint workflow.
-FROM php:8.4.27-apache
+FROM php:8.4.29-apache
 
-ARG MANTIS_VERSION=2.28.4
-# SHA-256 from the official mantisbt-2.28.4.tar.gz.digests file on SourceForge.
+ARG MANTIS_VERSION=2.29.0
+# SHA-256 from the official mantisbt-2.29.0.tar.gz.digests file on SourceForge.
 # Update together with MANTIS_VERSION.
-ARG MANTIS_SHA256=a400bd2957154baad3412130031e893d5c18cf1ed1cfb38b77ee64afd1ed2a33
+ARG MANTIS_SHA256=bf878d36e241e46084e524a3364647471a8446780aff6d77447e4c5475ed2c9d
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

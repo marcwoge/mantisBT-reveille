@@ -6,6 +6,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+- Test environment raised to MantisBT 2.29.0 and PHP 8.4.29; README and
+  SECURITY.md now recommend MantisBT 2.29.0 or newer. The original fix for
+  CVE-2026-47156 was incomplete, 2.28.4 is still affected.
+
 ### Changed
 - CI lint matrix now covers PHP 8.3, 8.4 and 8.5; PHP 8.2 (security end of
   life 2026-12-31) is no longer tested. The documented minimum (PHP 7.4) and
